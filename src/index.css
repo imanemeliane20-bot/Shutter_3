@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:wght@400;500;600;700&family=Redaction:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&family=Titan+One:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+
+  --color-text:#222120;
+  --color-bg: #000000fd;
+  --color-primary:#ffffff;
+  --color-browny: #2243fff0;
+  --color-accent: #FCE613;
+  --color-secondary:#ffffff;
+
+  --font-Redaction: "Redaction";
+  --font-Titan: "Titan One";
+  --font-Nunito: "Nunito", sans-serif;
+  --font-Lobster:"Lobster Two", sans-serif;
+
+}
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+};
