@@ -176,15 +176,15 @@ export default function BlogPost() {
   };
 
   return (
-    <section className="min-h-screen bg-bg text-text">
+    <section className="min-h-screen bg-bg text-primary">
       <div className="max-w-240 mx-auto px-5 md:px-8 py-20 lg:py-26">
 
         {/* Article container */}
-        <article className="border border-text p-5 sm:p-8 md:p-10">
+        <article className="border border-primary p-5 sm:p-8 md:p-10">
 
           {/* Article metadata */}
           <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
-            <div className="flex items-center gap-3 font-Kalam text-xs text-text/70">
+            <div className="flex items-center gap-3 font-Kalam text-xs text-primary/70">
               <span>{article.date}</span>
               <span>·</span>
               <span>{article.readTime}</span>
@@ -201,7 +201,7 @@ export default function BlogPost() {
               />
 
               {isMenuOpen && (
-                <div className="absolute right-0 top-full mt-2 z-50 w-48 bg-text border border-text/20 text-bg shadow-xl p-3">
+                <div className="absolute right-0 top-full mt-2 z-50 w-48 bg-primary border border-primary/20 text-bg shadow-xl p-3">
                   <button
                     type="button"
                     onClick={() => {
@@ -225,7 +225,7 @@ export default function BlogPost() {
           </h1>
 
           {/* Introduction */}
-          <p className="font-Kalam text-text/90 text-sm md:text-base leading-8 mb-8">
+          <p className="font-Kalam text-primary/90 text-sm md:text-base leading-8 mb-8">
             {article.description}
           </p>
 
@@ -242,7 +242,7 @@ export default function BlogPost() {
                   {section.paragraphs.map((paragraph, paragraphIndex) => (
                     <p
                       key={paragraphIndex}
-                      className="font-Kalam text-text/85 text-sm leading-7"
+                      className="font-Kalam text-primary/85 text-sm leading-7"
                     >
                       {paragraph}
                     </p>
@@ -255,7 +255,7 @@ export default function BlogPost() {
                     {section.bullets.map((bullet, bulletIndex) => (
                       <li
                         key={bulletIndex}
-                        className="font-Kalam text-text/85 text-sm leading-7 pl-1"
+                        className="font-Kalam text-primary/85 text-sm leading-7 pl-1"
                       >
                         {bullet}
                       </li>
@@ -274,7 +274,7 @@ export default function BlogPost() {
                     />
 
                     {section.imageCaption && (
-                      <figcaption className="font-Kalam text-text/50 text-xs text-center mt-3">
+                      <figcaption className="font-Kalam text-primary/50 text-xs text-center mt-3">
                         {section.imageCaption}
                       </figcaption>
                     )}
@@ -286,7 +286,7 @@ export default function BlogPost() {
           </div>
 
           {/* Article footer */}
-          <div className="mt-12 pt-6 border-t border-text/20">
+          <div className="mt-12 pt-6 border-t border-primary/20">
 
             {/* Social sharing */}
             <div className="flex items-center gap-6 mb-6">
@@ -294,7 +294,7 @@ export default function BlogPost() {
                 href={`https://twitter.com/intent/tweet?url=${encodeURIComponent(shareUrl)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="cursor-pointer text-text flex items-center justify-center text-xl"
+                className="cursor-pointer text-primary flex items-center justify-center text-xl"
                 aria-label="Share on X"
               >
                 𝕏
@@ -329,16 +329,16 @@ export default function BlogPost() {
             </div>
 
             {/* Article statistics */}
-            <div className="flex flex-wrap items-center gap-6 border-t border-text/20 pt-5">
+            <div className="flex flex-wrap items-center gap-6 border-t border-primary/20 pt-5">
 
-              <div className="flex items-center gap-2 text-text/60">
+              <div className="flex items-center gap-2 text-primary/60">
                 <Eye size={19} strokeWidth={1.6} />
                 <span className="font-Kalam text-sm">
                   {article.views} views
                 </span>
               </div>
 
-              <div className="flex items-center gap-2 text-text/60">
+              <div className="flex items-center gap-2 text-primary/60">
                 <MessageSquare size={18} strokeWidth={1.6} />
                 <span className="font-Kalam text-sm">
                   {article.comments + comments.length} comments
@@ -358,7 +358,7 @@ export default function BlogPost() {
                 Keep exploring
               </p>
 
-              <h2 className="font-Kalam text-text text-3xl font-bold">
+              <h2 className="font-Kalam text-primary text-3xl font-bold">
                 Related Articles
               </h2>
             </div>
@@ -368,7 +368,7 @@ export default function BlogPost() {
                 <Link
                   key={post.id}
                   to={`/blog/${post.slug}`}
-                  className="group border border-text/30 hover:border-accent transition-colors"
+                  className="group border border-primary/30 hover:border-accent transition-colors"
                 >
                   <div className="aspect-4/3 overflow-hidden">
                     <img
@@ -383,7 +383,7 @@ export default function BlogPost() {
                       {post.category}
                     </p>
 
-                    <h3 className="font-Kalam text-text text-lg leading-relaxed">
+                    <h3 className="font-Kalam text-primary text-lg leading-relaxed">
                       {post.title}
                     </h3>
 
@@ -399,15 +399,15 @@ export default function BlogPost() {
         )}
 
         {/* Comments section */}
-        <section className="mt-12 border border-text/40 p-5 md:p-8">
+        <section className="mt-12 border border-primary/40 p-5 md:p-8">
 
           {/* Comments heading */}
-          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-text/20 pb-5 mb-7">
-            <h2 className="font-Kalam text-text text-xl font-bold">
+          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-primary/20 pb-5 mb-7">
+            <h2 className="font-Kalam text-primary text-xl font-bold">
               Comments
             </h2>
 
-            <span className="font-Kalam text-text/50 text-sm flex items-center gap-2">
+            <span className="font-Kalam text-primary/50 text-sm flex items-center gap-2">
               <MessageSquare size={16} />
               {article.comments + comments.length} comments
             </span>
@@ -433,7 +433,7 @@ export default function BlogPost() {
               ))}
             </div>
 
-            <span className="font-Kalam text-text/60 text-xs">
+            <span className="font-Kalam text-primary/60 text-xs">
               {rating === 0
                 ? "Add a rating"
                 : `Your rating: ${rating}/5`}
@@ -441,7 +441,7 @@ export default function BlogPost() {
           </div>
 
           {/* Comment composer */}
-          <div className="relative border border-text/30 p-4 md:p-6">
+          <div className="relative border border-primary/30 p-4 md:p-6">
 
             {/* Comment input */}
             <textarea
@@ -449,7 +449,7 @@ export default function BlogPost() {
               onChange={(event) => setComment(event.target.value)}
               placeholder="Write a comment..."
               rows={4}
-              className="w-full bg-transparent text-text text-base outline-none resize-y placeholder:text-text/50"
+              className="w-full bg-transparent text-primary text-base outline-none resize-y placeholder:text-primary/50"
             />
 
             {/* Attachment previews */}
@@ -458,7 +458,7 @@ export default function BlogPost() {
                 {attachments.map((attachment, index) => (
                   <div
                     key={`${attachment.file.name}-${index}`}
-                    className="relative border border-text/20 p-2"
+                    className="relative border border-primary/20 p-2"
                   >
                     {attachment.file.type.startsWith("image/") ? (
                       <img
@@ -482,7 +482,7 @@ export default function BlogPost() {
                       type="button"
                       onClick={() => removeAttachment(index)}
                       aria-label={`Remove ${attachment.file.name}`}
-                      className="absolute -top-2 -right-2 rounded-full bg-text text-bg p-1 hover:bg-accent hover:text-black"
+                      className="absolute -top-2 -right-2 rounded-full bg-primary text-bg p-1 hover:bg-accent hover:text-black"
                     >
                       <X size={13} />
                     </button>
@@ -493,7 +493,7 @@ export default function BlogPost() {
 
             {/* Emoji picker */}
             {showEmojiPicker && (
-              <div className="absolute bottom-full left-4 mb-2 z-50 bg-bg border border-text/20 shadow-xl p-3 grid grid-cols-5 gap-3">
+              <div className="absolute bottom-full left-4 mb-2 z-50 bg-bg border border-primary/20 shadow-xl p-3 grid grid-cols-5 gap-3">
                 {emojis.map((emoji) => (
                   <button
                     key={emoji}
@@ -526,7 +526,7 @@ export default function BlogPost() {
             />
 
             {/* Composer toolbar */}
-            <div className="flex items-center gap-6 mt-5 text-text">
+            <div className="flex items-center gap-6 mt-5 text-primary">
 
               {/* Emoji */}
               <button
@@ -563,7 +563,7 @@ export default function BlogPost() {
           {/* Composer actions */}
           <div className="flex flex-wrap items-center justify-between gap-4 mt-5">
 
-            <p className="font-Kalam text-sm text-text/60">
+            <p className="font-Kalam text-sm text-primary/60">
               Share your thoughts about this article.
             </p>
 
@@ -573,7 +573,7 @@ export default function BlogPost() {
               <button
                 type="button"
                 onClick={cancelComment}
-                className="font-Kalam text-sm text-accent hover:text-text transition-colors cursor-pointer"
+                className="font-Kalam text-sm text-accent hover:text-primary transition-colors cursor-pointer"
               >
                 Cancel
               </button>
@@ -583,7 +583,7 @@ export default function BlogPost() {
                 type="button"
                 onClick={publishComment}
                 disabled={!comment.trim() && attachments.length === 0}
-                className="bg-accent text-black px-7 py-3 font-Kalam text-sm hover:bg-text hover:text-bg transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+                className="bg-accent text-black px-7 py-3 font-Kalam text-sm hover:bg-primary hover:text-bg transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
               >
                 Publish
               </button>
@@ -598,10 +598,10 @@ export default function BlogPost() {
               {comments.map((item, index) => (
                 <div
                   key={index}
-                  className="border-t border-text/15 pt-5"
+                  className="border-t border-primary/15 pt-5"
                 >
                   {item.text && (
-                    <p className="font-Kalam text-text/80 text-sm">
+                    <p className="font-Kalam text-primary/80 text-sm">
                       {item.text}
                     </p>
                   )}
@@ -625,7 +625,7 @@ export default function BlogPost() {
                               className="max-w-64 max-h-48"
                             />
                           ) : (
-                            <p className="text-sm text-text/70">
+                            <p className="text-sm text-primary/70">
                               {attachment.file.name}
                             </p>
                           )}

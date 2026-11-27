@@ -7,6 +7,7 @@ import Portfolio from "./Portfolio/Portfolio"
 import Services from "./Services/Services"
 import Contact from "./Contact/Contact"
 import Blog from "./Blog/Blog"
+import BlogPost from "./Blog/BlogPost"
 
 const App = () => {
   return (
@@ -18,6 +19,8 @@ const App = () => {
         <Route path="/services" element={<Services />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogPost />} />
+
 
       </Routes>
       <Footer />
